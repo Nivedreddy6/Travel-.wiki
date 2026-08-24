@@ -1,13 +1,18 @@
 # 🧭 Welcome to the Travel Explorer Wiki
 
+<p align="left">
+  <a href="https://github.com/Nivedreddy6/Travel-"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F_Back_to-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Back to Repository" /></a>
+  <a href="https://travel-rose-kappa.vercel.app"><img src="https://img.shields.io/badge/LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" /></a>
+</p>
+
 Welcome to the official documentation and knowledge base for **Travel Explorer**! This wiki provides a reference for developers, contributors, and users to understand the architecture, design, and workflows of the application.
 
 ---
 
 ## 🔗 Quick Links
 
+- ⬅️ **Code Repository**: [https://github.com/Nivedreddy6/Travel-](https://github.com/Nivedreddy6/Travel-)
 - 🌐 **Live Web Application**: [https://travel-rose-kappa.vercel.app](https://travel-rose-kappa.vercel.app)
-- 🐙 **GitHub Repository**: [https://github.com/Nivedreddy6/Travel-](https://github.com/Nivedreddy6/Travel-)
 - ⚡ **Mock REST API**: [https://my-json-server.typicode.com/Nivedreddy6/Travel-](https://my-json-server.typicode.com/Nivedreddy6/Travel-)
 
 ---
@@ -42,3 +47,32 @@ Welcome to the official documentation and knowledge base for **Travel Explorer**
 git clone https://github.com/Nivedreddy6/Travel-.git
 cd travel
 npm install
+```
+
+### 2. Run Servers
+
+**Terminal 1 (Mock API Server):**
+```bash
+npm run server
+```
+
+**Terminal 2 (Frontend Dev Server):**
+```bash
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+---
+
+## 📡 REST API Endpoints
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/destinations` | Fetch all destinations |
+| `GET` | `/destinations/:id` | Fetch destination by ID |
+| `POST` | `/destinations` | Add a new destination |
+| `PUT` | `/destinations/:id` | Update an existing destination |
+| `DELETE` | `/destinations/:id` | Delete a destination |
+| `GET` | `/users?email=...` | User login lookup |
+| `POST` | `/users` | User registration |
